@@ -1,7 +1,8 @@
 
-import { Text, View, StyleSheet, ImageBackground, Image } from "react-native";
+import { Image, ImageBackground, StyleSheet, Text, View } from "react-native";
 // import 'package:google_fonts/google_fonts.dart';
-import  {Input} from "../components/input/Input"
+import { Botao } from "../components/botao/Botao";
+import { Input } from "../components/input/Input";
 
 export default function Index() {
   return (
@@ -18,10 +19,12 @@ export default function Index() {
       <Text style={styles.titulo}>Consulte seu CEP</Text>
       {/* input */}
       <Input/>
+      {/* botao */}
+      <Botao tituloBotao='Consultar'/>
 
       </View>
      
-      {/* botao */}
+     
       {/* card de informacao */}
 
 
