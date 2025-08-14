@@ -1,8 +1,9 @@
 
-import { Image, ImageBackground, StyleSheet, Text, View } from "react-native";
+import { Image, ImageBackground, StyleSheet, Text, View, ScrollView } from "react-native";
 // import 'package:google_fonts/google_fonts.dart';
 import { Botao } from "../components/botao/Botao";
 import { Input } from "../components/input/Input";
+import { Card } from "../components/card/Card";
 
 export default function Index() {
   return (
@@ -12,20 +13,26 @@ export default function Index() {
         style={styles.imgFundo}>
         <Image source={require('../assets/images/Group6.png')} style={styles.logo}></Image>
       </ImageBackground>
-      {/* campo de consulta */}
-      <View style={styles.container}>
+      <ScrollView style={styles.containerScroll}>
 
-      {/* titulo */}
-      <Text style={styles.titulo}>Consulte seu CEP</Text>
-      {/* input */}
-      <Input/>
-      {/* botao */}
-      <Botao tituloBotao='Consultar'/>
+        {/* campo de consulta */}
+        <View style={styles.container}>
 
-      </View>
-     
-     
-      {/* card de informacao */}
+          {/* titulo */}
+          <Text style={styles.titulo}>Consulte seu CEP</Text>
+          {/* input */}
+          <Input />
+          {/* botao */}
+          <Botao tituloBotao='Consultar' />
+
+          {/* card de informacao */}
+          <Card card='Informações do CEP' />
+
+        </View>
+      </ScrollView>
+
+
+
 
 
 
@@ -47,15 +54,20 @@ const styles = StyleSheet.create({
     height: 120
   },
   container: {
-    flex: 1.5,
     alignItems: "center",
+    width: "100%",
+    minHeight: "100%",
+    gap: 40
+  },
+  containerScroll: {
+    flex: 1.5,
     paddingTop: 50,
     paddingBottom: 50,
-    gap: 40
+    height: '100%'
   },
   titulo: {
     fontSize: 25,
-    
+
 
 
   }
